@@ -1,0 +1,385 @@
+:root {
+  /* Core palette */
+  --page-bg: #165a2b;
+  --nav-bg: #f7abd2;
+  --card-bg: #efdbd4;
+  --highlight-bg: #cfdbd3;
+
+  /* Text colors */
+  --text-main: #4b2e2b;
+  --text-heading: #165a2b;
+  --text-muted: #6b6662;
+  --text-light: #ffffff;
+
+  /* UI colors */
+  --accent-blue: #07a5c3;
+  --accent-yellow: #f4b324;
+  --error-red: #dc3545;
+  --border-soft: #d8d3cd;
+  --divider: #e8e3dc;
+
+  /* Effects */
+  --shadow-soft: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Base layout */
+body {
+  margin: 0;
+  background: var(--page-bg);
+  color: var(--text-main);
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--nav-bg) !important;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.navbar-brand {
+  color: var(--text-heading) !important;
+  font-weight: 700;
+  font-size: 2.25rem;
+  letter-spacing: 0.5px;
+}
+
+.navbar .nav-link {
+  color: var(--text-heading) !important;
+  font-weight: 500;
+  font-size: 1.25rem;
+  margin-left: 8px;
+  margin-right: 8px;
+  padding: 6px 14px;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.navbar .router-link-active,
+.navbar .router-link-exact-active {
+  background-color: var(--highlight-bg);
+  color: var(--text-heading) !important;
+  border-radius: 4px;
+}
+
+.navbar .router-link-active:hover,
+.navbar .router-link-exact-active:hover {
+  background-color: var(--highlight-bg);
+  color: var(--text-heading) !important;
+}
+
+/* Page spacing */
+.container.mt-4 {
+  padding-top: 8px;
+  padding-bottom: 32px;
+}
+
+/* Cards */
+.card {
+  background: var(--card-bg);
+  border: none;
+  border-radius: 10px;
+  box-shadow: var(--shadow-soft);
+}
+
+.card-body {
+  padding: 24px;
+}
+
+.card-title {
+  display: block;
+  font-size: 2.0rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--text-heading);
+  margin-bottom: 18px;
+}
+
+.card-subtitle {
+  color: var(--text-main) !important;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5 {
+  color: var(--text-heading);
+  font-weight: 700;
+}
+
+/* Tables */
+.table {
+  background: transparent;
+}
+
+.todo-table tbody tr {
+  border-bottom: 1px solid var(--divider);
+}
+
+.todo-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.todo-table td {
+  padding-top: 16px;
+  padding-bottom: 16px;
+  vertical-align: middle;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 18px;
+  border-radius: 0;
+  border-width: 2px;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background-color: var(--accent-blue);
+  border-color: var(--accent-blue);
+  color: var(--text-light);
+}
+
+.btn-primary:hover {
+  background-color: #0591ab;
+  border-color: #0591ab;
+  color: var(--text-light);
+}
+
+.btn-warning {
+  background-color: var(--accent-yellow);
+  border-color: var(--accent-yellow);
+  color: var(--text-heading);
+}
+
+.btn-warning:hover {
+  background-color: #e1a21f;
+  border-color: #e1a21f;
+  color: var(--text-heading);
+}
+
+.btn-danger {
+  background-color: var(--error-red);
+  border-color: var(--error-red);
+  color: var(--text-light);
+}
+
+.btn-danger:hover {
+  background-color: #d13f00;
+  border-color: #d13f00;
+  color: var(--text-light);
+}
+
+.btn-submit {
+  background-color: var(--text-heading);
+  border-color: var(--text-heading);
+  color: var(--text-light);
+  font-weight: 600;
+}
+
+.btn-submit:hover {
+  background-color: #134a23;
+  border-color: #134a23;
+  color: var(--text-light);
+}
+
+.priority-btn {
+  width: 180px
+  max-width: 100%;
+}
+
+/* Forms */
+.form-label {
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.form-control,
+.form-select {
+  background-color: #fffdf8;
+  color: var(--text-main);
+  border: 2px solid var(--border-soft);
+  border-radius: 0;
+  padding: 10px 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: #ffffff;
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 0 0.2rem rgba(7, 165, 195, 0.2);
+}
+
+.form-control::placeholder {
+  color: var(--text-main);
+  opacity: 1;
+}
+
+select {
+  color: var(--text-main);
+}
+
+/* Form sections */
+.form-section-title {
+  margin-top: 24px;
+  margin-bottom: 12px;
+  color: var(--text-heading);
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+fieldset {
+  border: 10px solid var(--text-heading);
+  border-radius: px;
+  padding: 10px 20px 20px 20px;
+  margin-bottom: 24px;
+  background: transparent;
+}
+
+fieldset legend {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 0;
+  float: none;
+  text-align: center;
+  color: var(--text-heading);
+  font-weight: 700;
+}
+
+/* Validation */
+.invalid-feedback {
+  color: var(--error-red);
+  font-weight: 500;
+}
+
+/* Priority tags */
+.priority-high,
+.priority-low {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.priority-high {
+  background: var(--error-red);
+  color: var(--text-light);
+}
+
+.priority-low {
+  background: var(--accent-yellow);
+  color: var(--text-heading);
+}
+
+
+
+/* Helpers */
+hr {
+  border: 0;
+  border-top: 2px solid var(--divider);
+  opacity: 1;
+}
+
+a {
+  color: var(--accent-blue);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--error-red);
+}
+
+/* Responsive adjustmet*/
+@media (max-width: 768px) {
+  .priority-btn {
+    width: 100%;
+  }
+}
+
+.todo-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.priority-btn {
+  width: 100%;
+  max-width: 180px;
+}
+
+.delete-btn {
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .todo-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .priority-btn,
+  .delete-btn {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+/* Desktop by default */
+.desktop-task-table {
+  display: block;
+}
+
+.mobile-task-list {
+  display: none;
+}
+
+/* Mobile task cards */
+.mobile-task-card {
+  background: #fffdf8;
+  border: 2px solid var(--border-soft);
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 14px;
+}
+
+.mobile-task-title {
+  color: var(--text-heading);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.mobile-task-priority {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.mobile-task-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mobile-task-actions .btn {
+  width: 100%;
+}
+
+/* Switch from table to cards on phone */
+@media (max-width: 768px) {
+  .desktop-task-table {
+    display: none;
+  }
+
+  .mobile-task-list {
+    display: block;
+  }
+}
